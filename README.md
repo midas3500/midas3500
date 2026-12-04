@@ -1,6 +1,6 @@
-# Olá, eu sou o Kauan 👋
+# Oi, meu nome é Kauan 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em desenvolvimento web, lógica de programação e criação de jogos 2D. Gosto de construir projetos práticos, interfaces com personalidade e soluções diretas ao ponto.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em desenvolvimento web, lógica de programação e criação de jogos 2D. Gosto de construir projetos práticos, e soluções diretas ao ponto. Sou um iniciante e quero aprender muito mais sobre as tecnologias.
 
 ---
 
@@ -25,14 +25,6 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em desenvol
 
 ---
 
-### 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=midas3500&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=midas3500&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-
----
 
 ### 📫 Onde me encontrar
 
